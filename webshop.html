@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Webshop – GeDa Studio</title><meta name="description" content="Vicces pólók, párnák és prémium egyedi képes nyomtatás.">
+<script>try{var t=JSON.parse(localStorage.getItem("geda_theme"));document.documentElement.dataset.theme=(t==="dark"||t==="light")?t:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%95%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<noscript><p style="padding:16px;text-align:center">A weboldal működéséhez JavaScript szükséges. Kérjük, kapcsold be a böngésződben.</p></noscript>
+<main id="main"><section><div class="wrap"><div class="sec-head"><h1 style="font-size:clamp(2rem,5vw,3.5rem)">Webshop</h1><p class="lead">Válassz szöveget, színt és méretet. A prémium egyedi termékeknél a kép linkjét vagy leírását is add meg.</p></div>
+<div class="toolbar"><div class="field"><label for="q">Keresés</label><input id="q" type="search" placeholder="pl. kávé, hétfő, párna…" autocomplete="off" maxlength="60"></div>
+<div class="field sm"><label for="sort">Rendezés</label><select id="sort"><option value="default">Ajánlott sorrend</option><option value="price-asc">Ár: növekvő</option><option value="price-desc">Ár: csökkenő</option><option value="name">Név szerint (A–Z)</option></select></div>
+<button class="btn pop" id="surprise" type="button">🎲 Meglepetés darab</button></div>
+<div class="tabs" id="tabs" aria-label="Kategóriák"></div><p class="muted result-info" id="resultInfo" aria-live="polite"></p><div class="grid" id="catalog"></div></div></section></main>
+<script src="products.js"></script><script src="app.js"></script><script src="cart.js"></script></body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GeDa Studio – Hülye szövegek, prémium minőség</title><meta name="description" content="Vicces, ironikus pólók és párnák Geri és Dani műhelyéből.">
+<script>try{var t=JSON.parse(localStorage.getItem("geda_theme"));document.documentElement.dataset.theme=(t==="dark"||t==="light")?t:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%95%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<noscript><p style="padding:16px;text-align:center">A weboldal működéséhez JavaScript szükséges. Kérjük, kapcsold be a böngésződben.</p></noscript>
+<main id="main">
+<section class="hero"><div class="wrap"><h1>Hülye szövegek, <em>prémium minőség</em> – Geri &amp; Dani műhelyéből</h1>
+<p class="lead">Vicces, ironikus és teljesen felesleges mondatok pólókon és párnákon. Mert a mindennapokat csak humorral lehet elviselni.</p>
+<div class="cta-row"><a class="btn" href="webshop.html">Irány a webshop</a><a class="btn pop" href="webshop.html#surprise">🎲 Meglepetés darab</a><a class="btn alt" href="kozosseg.html">Közösség és szavazások</a></div></div></section>
+<section><div class="wrap"><div class="sec-head"><h2>Kedvenc hülyeségeink</h2><p class="lead">Ezeket viselik és ölelgetik a legtöbben. Színt és méretet itt is választhatsz.</p></div><div class="grid" id="featured"></div></div></section>
+<section><div class="wrap"><div class="banner"><div><h2>Prémium Egyedi Képes Nyomtatás</h2><p style="margin-top:12px">Küldd el a kedvenc fotódat vagy grafikádat, mi pedig kiváló minőségben ráhúzzuk egy pólóra vagy párnára. A kosárba tétel előtt add meg a kép linkjét vagy írd le az ötleted, és egyeztetünk veled a részletekről.</p><div class="cta-row"><a class="btn" href="webshop.html#premium">Egyedi termékek megtekintése</a></div></div>
+<div><p><strong>Képminőség-ellenőrző:</strong></p><ul class="print-check"><li>Felbontás: legalább 1500×1500 px, éles kép.</li><li>Megosztás: a Drive vagy Dropbox link legyen nyilvánosan megnyitható.</li><li>Leírás: írd le, hova és mekkora legyen a kép.</li></ul><p style="margin-top:12px"><strong>Így megy:</strong></p><ol style="padding-left:20px;margin-top:8px"><li>Válaszd ki a pólót vagy a párnát.</li><li>Add meg a kép linkjét vagy leírását.</li><li>Fizess PayPallal vagy bankkártyával, és mi nyomtatunk.</li></ol></div></div></div></section>
+<section><div class="wrap"><div class="card" style="max-width:720px;margin-inline:auto;text-align:center"><h2>Poén-generátor</h2><p class="lead">Nincs ötleted, mit viselj? Nyomj a gombra, és kapsz egy hülye mondatot.</p><p id="jokeOut" class="lead" aria-live="polite" style="font-weight:800;min-height:3em">Még nem dobtál poént.</p><div class="cta-row" style="justify-content:center"><button class="btn pop" id="jokeBtn" type="button">🎲 Dobd a poént</button><button class="btn alt" id="jokeCopy" type="button" hidden>Poén másolása</button></div></div></div></section>
+<section><div class="wrap"><div class="card" style="max-width:720px;margin-inline:auto"><h2>Szövegötlet beküldő</h2><p class="lead">Van egy ütős, hülye mondatod? Küldd be! Ha Geri és Dani szerint elég jó, valódi termék lesz belőle.</p>
+<form id="ideaForm" novalidate><div class="hp" aria-hidden="true"><label>Ezt hagyd üresen<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label for="idea">Szövegötleted (10–140 karakter)</label><textarea id="idea" name="idea" rows="3" maxlength="140"></textarea><div class="counter" id="ideaCount" aria-hidden="true">0 / 140</div><div class="err" data-err="idea"></div>
+<label for="itarget">Mire kerüljön?</label><select id="itarget" name="target"><option>Pólóra</option><option>Párnára</option><option>Mindkettőre</option></select>
+<label for="iname">Neved (nem kötelező)</label><input id="iname" name="name" maxlength="40" autocomplete="name"><div class="err" data-err="name"></div>
+<div class="cta-row"><button class="btn pop" type="submit">Ötlet beküldése</button></div><div id="ideaMsg" role="status"></div></form></div></div></section>
+</main>
+<script src="products.js"></script><script src="app.js"></script><script src="cart.js"></script></body></html>

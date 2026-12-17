@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kapcsolat – GeDa Studio</title><meta name="description" content="Kövess minket, olvasd el a gyakori kérdéseket, vagy írj üzenetet.">
+<script>try{var t=JSON.parse(localStorage.getItem("geda_theme"));document.documentElement.dataset.theme=(t==="dark"||t==="light")?t:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%95%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<noscript><p style="padding:16px;text-align:center">A weboldal működéséhez JavaScript szükséges. Kérjük, kapcsold be a böngésződben.</p></noscript>
+<main id="main"><section><div class="wrap"><div class="sec-head"><h1 style="font-size:clamp(2rem,5vw,3.5rem)">Kövess minket</h1><p class="lead">Itt találsz meg minket, ahol Geri és Dani a legújabb hülyeségeket posztolja.</p></div><div class="grid" id="socials"></div></div></section>
+<section><div class="wrap" style="display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))"><div><h2>Gyakori kérdések</h2><div style="margin-top:20px" id="faq"></div></div>
+<div class="card"><h2>Írj nekünk</h2><form id="contactForm" novalidate><div class="hp" aria-hidden="true"><label>Ezt hagyd üresen<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label for="c-name">Neved</label><input id="c-name" name="name" autocomplete="name" maxlength="80"><div class="err" data-err="name"></div>
+<label for="c-email">E-mail címed</label><input id="c-email" name="email" type="email" autocomplete="email" maxlength="120"><div class="err" data-err="email"></div>
+<label for="c-msg">Üzeneted</label><textarea id="c-msg" name="message" rows="5" maxlength="2000"></textarea><div class="err" data-err="message"></div>
+<div class="cta-row"><button class="btn" type="submit">Üzenet küldése</button></div><div id="contactMsg" role="status"></div></form></div></div></section></main>
+<script src="products.js"></script><script src="app.js"></script><script src="cart.js"></script></body></html>
